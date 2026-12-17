@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="project"/>
+        <attribute name="authors" value="Baxromov-Davlatbek"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 03:12:06 "/>
+        <attribute name="created" value="QmF4cm9tb3YtRGF2bGF0YmVrO1BDLTEyOzIwMjYtMTItMTc7IjAyOjUyOjQxICI7MzI4Mg=="/>
+        <attribute name="edited" value="QmF4cm9tb3YtRGF2bGF0YmVrO1BDLTEyOzIwMjYtMTItMTc7IjAzOjEyOjA2ICI7MTszMzg4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="seat" type="Integer" array="False" size=""/>
+            <output expression="&quot;&#1042;&#1074;&#1086;&#1076;&#1080; &#1084;&#1077;&#1089;&#1090;&#1086; &#1087;&#1086;&#1083;&#1086;&#1078;&#1077;&#1085;&#1080;&#1077;&quot;" newline="True"/>
+            <input variable="seat"/>
+            <if expression="seat &lt; 1 or seat &gt; 20">
+                <then>
+                    <output expression="&quot;&#1053;&#1077;&#1090; &#1090;&#1072;&#1082;&#1086;&#1075;&#1086;  &#1084;&#1077;&#1089;&#1090;&#1086;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="seat % 4 ==1 or seat % 4 == 0">
+                        <then>
+                            <output expression="&quot;&#1059; &#1074;&#1072;&#1089; &#1084;&#1077;&#1089;&#1090;&#1086; &#1091; &#1086;&#1082;&#1085;&#1072;&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;&#1059; &#1074;&#1072;&#1089; &#1084;&#1077;&#1089;&#1090;&#1086;  &#1091; &#1087;&#1088;&#1086;&#1093;&#1086;&#1076;&#1072;&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
